@@ -8,7 +8,7 @@ You will need Maven to build the projects. The SmartValidator2 also requires jav
 
       `$ sudo pacman -S jre8-openjdk-headless jre8-openjdk jdk8-openjdk openjdk8-doc openjdk8-src`
 
-      `$ sudo archlinux-java -set java-8-openjdk/jre`
+      `$ sudo archlinux-java set java-8-openjdk/jre`
 
    * (For Debian-based,)
 
@@ -38,11 +38,11 @@ You will need Maven to build the projects. The SmartValidator2 also requires jav
 
       `$ sudo pacman -S maven`
 
-      `$ sudo apt-get install maven`
+
 
    * (For Debian-based,)
 
-      `$ sudo apt-get install postgresql postgresql-client`
+      `$ sudo apt-get install maven`
 
 
 ## Installation
@@ -53,7 +53,7 @@ Now we can download the SmartValidator and build the project. Please make sure y
 
 1. Clone the SmartValidator2 from the Github.
 
-    `$ git clone --recursive https://github.com/tmshlvck/SmartValidator2/tree/feature/get-jar-working`
+    `$ git clone --recursive -b feature/get-jar-working https://github.com/tmshlvck/SmartValidator2`
 
 2. Change directory to SmartValidator2
 
