@@ -25,6 +25,8 @@ You will need Maven to build the projects. The SmartValidator2 also requires jav
 
       `$ sudo systemctl enable postgresql.service`
 
+      `$ sudo su - postgres -c "initdb --locale en_US.UTF-8 -D '/var/lib/postgres/data'"`
+
       `$ sudo systemctl start postgresql.service`
 
    * (For Debian-based,)
